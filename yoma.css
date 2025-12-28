@@ -99,7 +99,9 @@ nav {
     font-size: 2rem;
     color: var(--navy-blue);
 }
-
+.section-title h2{
+    text-align:center;
+}
 /* --- Category & Product Grids --- */
 .category-grid, .product-grid {
     display: grid;
@@ -267,4 +269,5 @@ footer {
         margin: 5px 0;
         transition: 0.3s;
     }
+
 }
